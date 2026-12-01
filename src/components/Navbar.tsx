@@ -29,6 +29,12 @@ export function Navbar() {
               >
                 Projects
               </Link>
+              <a
+                href="https://talks.hirotask.me/"
+                className="text-[14px] text-gray-400 hover:text-gray-100 transition-colors"
+              >
+                Talks
+              </a>
             </div>
           </div>
 
