@@ -4,7 +4,7 @@ title: hirotask
 
 Hi, there! I'm hirotask, a web engineer.
 
-I give some [talks](https://speakerdeck.com/hirotask) at conferences and study sessions, and I post blogs on [Qiita](https://qiita.com/hirotask). More essay-style content is posted on [sizu.me](https://sizu.me/hirotask).
+I give some [talks](https://talks.hirotask.me/) at conferences and study sessions, and I post blogs on [Qiita](https://qiita.com/hirotask). More essay-style content is posted on [sizu.me](https://sizu.me/hirotask).
 
 My skill summary can also be viewed from [Lapras](https://lapras.com/public/OYZ0ICC).
 
